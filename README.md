@@ -1,6 +1,18 @@
 # RenderClonkAddon
-An addon for Blender 3.0+ to produce graphic assets for the game LegacyClonk and Clonk Rage. 
-It can import meshes/animations of Clonks and it contains a spritesheet renderer which can render things like Clonks, buildings, vehicles (etc.) and export them directly to these games. [(Feature Video)](https://www.youtube.com/watch?v=XdD8F05txps&ab_channel=robinhohni)
+An add-on for Blender 3.0+ to produce graphical assets for the game [LegacyClonk](https://forum.clonkspot.org/t/legacyclonk-364-is-here-community-update-for-clonk-rage/1372) and [Clonk Rage](http://www.clonk.de/cr.php?lng=de). 
+It can import meshes/animations of Clonks and it contains a spritesheet renderer which can render things like Clonks, buildings, vehicles (etc.) and export them directly to these games. [Feature Video](https://www.youtube.com/watch?v=XdD8F05txps&ab_channel=robinhohni)
+
+<img width="960" height="595" alt="RenderClonksBanditPreview" src="https://github.com/user-attachments/assets/10cd411a-598b-4e11-9736-8c977229e920" />
+
+## Assets
+
+There is another repository that contains Clonk Assets https://github.com/RoboClonk/RenderClonkAssets with improved animations among other things. The add-on can import them directly.
+
+## Examples
+
+There is an [Examples Release](https://github.com/RoboClonk/RenderClonkAddon/releases/tag/Example) containing several example files that demonstrate the add-on.
+
+
 
 ## Installation
 1. Go to the releases to get the latest stable version of the addon
@@ -20,17 +32,11 @@ or download the repository directly as zip-file. You don't need to unzip the add
 4. From there you can import Clonk meshes and animations as well as render spritesheets for them.
 
 
-## Examples
-
-There is an [Examples Release](https://github.com/RoboClonk/RenderClonkAddon/releases/tag/Example) containing several example files that demonstrate the addon.
 
 
+## Your own Clonk content files
 
-## Clonk content files
-
-I uploaded a folder as an extra release, that contains [clonk content files](https://github.com/RoboClonk/RenderClonkAddon/releases/tag/Content), that can be imported by the addon.
-
-If you have your own content files and want to import them with the addon, your folder structure should look like this: 
+If you have your own content files and want to import them with the add-on, your folder structure should look like this: 
 
 ```python
      Clonk Content
